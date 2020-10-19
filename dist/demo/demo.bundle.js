@@ -302,7 +302,7 @@ var BootstrapNotToggle = function BootstrapNotToggle(_ref) {
       title = _ref.title,
       checked = _ref.checked;
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
-    className: "form-check-inline"
+    className: "form-check-inline ".concat(className)
   }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("input", {
     id: "notToggle",
     className: "form-check-input",
@@ -312,7 +312,6 @@ var BootstrapNotToggle = function BootstrapNotToggle(_ref) {
     },
     checked: !!checked
   }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("label", {
-    className: className,
     title: title,
     htmlFor: "notToggle"
   }, "Not"));
@@ -417,6 +416,17 @@ BootstrapValueEditor.displayName = 'ValueEditor';
 
 /***/ }),
 
+/***/ "./demo/github-fork-ribbon.scss":
+/*!**************************************!*\
+  !*** ./demo/github-fork-ribbon.scss ***!
+  \**************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+// extracted by mini-css-extract-plugin
+
+/***/ }),
+
 /***/ "./demo/main.tsx":
 /*!***********************!*\
   !*** ./demo/main.tsx ***!
@@ -426,24 +436,29 @@ BootstrapValueEditor.displayName = 'ValueEditor';
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var nanoid__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! nanoid */ "./node_modules/nanoid/index.browser.js");
-/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
-/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */ var react_dom__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! react-dom */ "./node_modules/react-dom/index.js");
-/* harmony import */ var react_dom__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(react_dom__WEBPACK_IMPORTED_MODULE_2__);
-/* harmony import */ var _src__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../src */ "./src/index.ts");
-/* harmony import */ var _src_query_builder_scss__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../src/query-builder.scss */ "./src/query-builder.scss");
-/* harmony import */ var _src_query_builder_scss__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_src_query_builder_scss__WEBPACK_IMPORTED_MODULE_4__);
-/* harmony import */ var _AntDActionElement__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./AntDActionElement */ "./demo/AntDActionElement.tsx");
-/* harmony import */ var _AntDNotToggle__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./AntDNotToggle */ "./demo/AntDNotToggle.tsx");
-/* harmony import */ var _AntDValueEditor__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./AntDValueEditor */ "./demo/AntDValueEditor.tsx");
-/* harmony import */ var _AntDValueSelector__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ./AntDValueSelector */ "./demo/AntDValueSelector.tsx");
-/* harmony import */ var _BootstrapNotToggle__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ./BootstrapNotToggle */ "./demo/BootstrapNotToggle.tsx");
-/* harmony import */ var _BootstrapValueEditor__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ./BootstrapValueEditor */ "./demo/BootstrapValueEditor.tsx");
-/* harmony import */ var _with_antd_less__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ./with-antd.less */ "./demo/with-antd.less");
-/* harmony import */ var _with_antd_less__WEBPACK_IMPORTED_MODULE_11___default = /*#__PURE__*/__webpack_require__.n(_with_antd_less__WEBPACK_IMPORTED_MODULE_11__);
-/* harmony import */ var _with_bootstrap_scss__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ./with-bootstrap.scss */ "./demo/with-bootstrap.scss");
-/* harmony import */ var _with_bootstrap_scss__WEBPACK_IMPORTED_MODULE_12___default = /*#__PURE__*/__webpack_require__.n(_with_bootstrap_scss__WEBPACK_IMPORTED_MODULE_12__);
+/* harmony import */ var antd__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! antd */ "./node_modules/antd/es/index.js");
+/* harmony import */ var nanoid__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! nanoid */ "./node_modules/nanoid/index.browser.js");
+/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
+/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_2__);
+/* harmony import */ var react_dom__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! react-dom */ "./node_modules/react-dom/index.js");
+/* harmony import */ var react_dom__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(react_dom__WEBPACK_IMPORTED_MODULE_3__);
+/* harmony import */ var _src__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../src */ "./src/index.ts");
+/* harmony import */ var _src_query_builder_scss__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../src/query-builder.scss */ "./src/query-builder.scss");
+/* harmony import */ var _src_query_builder_scss__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(_src_query_builder_scss__WEBPACK_IMPORTED_MODULE_5__);
+/* harmony import */ var _AntDActionElement__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./AntDActionElement */ "./demo/AntDActionElement.tsx");
+/* harmony import */ var _AntDNotToggle__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./AntDNotToggle */ "./demo/AntDNotToggle.tsx");
+/* harmony import */ var _AntDValueEditor__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ./AntDValueEditor */ "./demo/AntDValueEditor.tsx");
+/* harmony import */ var _AntDValueSelector__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ./AntDValueSelector */ "./demo/AntDValueSelector.tsx");
+/* harmony import */ var _BootstrapNotToggle__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ./BootstrapNotToggle */ "./demo/BootstrapNotToggle.tsx");
+/* harmony import */ var _BootstrapValueEditor__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ./BootstrapValueEditor */ "./demo/BootstrapValueEditor.tsx");
+/* harmony import */ var _github_fork_ribbon_scss__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ./github-fork-ribbon.scss */ "./demo/github-fork-ribbon.scss");
+/* harmony import */ var _github_fork_ribbon_scss__WEBPACK_IMPORTED_MODULE_12___default = /*#__PURE__*/__webpack_require__.n(_github_fork_ribbon_scss__WEBPACK_IMPORTED_MODULE_12__);
+/* harmony import */ var _with_antd_less__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! ./with-antd.less */ "./demo/with-antd.less");
+/* harmony import */ var _with_antd_less__WEBPACK_IMPORTED_MODULE_13___default = /*#__PURE__*/__webpack_require__.n(_with_antd_less__WEBPACK_IMPORTED_MODULE_13__);
+/* harmony import */ var _with_bootstrap_scss__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! ./with-bootstrap.scss */ "./demo/with-bootstrap.scss");
+/* harmony import */ var _with_bootstrap_scss__WEBPACK_IMPORTED_MODULE_14___default = /*#__PURE__*/__webpack_require__.n(_with_bootstrap_scss__WEBPACK_IMPORTED_MODULE_14__);
+/* harmony import */ var _with_default_scss__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! ./with-default.scss */ "./demo/with-default.scss");
+/* harmony import */ var _with_default_scss__WEBPACK_IMPORTED_MODULE_15___default = /*#__PURE__*/__webpack_require__.n(_with_default_scss__WEBPACK_IMPORTED_MODULE_15__);
 function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
 
 function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
@@ -469,6 +484,14 @@ function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
 
 
 
+
+
+
+var Header = antd__WEBPACK_IMPORTED_MODULE_0__["Layout"].Header,
+    Sider = antd__WEBPACK_IMPORTED_MODULE_0__["Layout"].Sider,
+    Content = antd__WEBPACK_IMPORTED_MODULE_0__["Layout"].Content;
+var Option = antd__WEBPACK_IMPORTED_MODULE_0__["Select"].Option;
+var Title = antd__WEBPACK_IMPORTED_MODULE_0__["Typography"].Title;
 var controlClassnames = {
   default: {},
   bootstrap: {
@@ -486,19 +509,19 @@ var controlClassnames = {
 var controlElements = {
   default: {},
   bootstrap: {
-    notToggle: _BootstrapNotToggle__WEBPACK_IMPORTED_MODULE_9__["default"],
-    valueEditor: _BootstrapValueEditor__WEBPACK_IMPORTED_MODULE_10__["default"]
+    notToggle: _BootstrapNotToggle__WEBPACK_IMPORTED_MODULE_10__["default"],
+    valueEditor: _BootstrapValueEditor__WEBPACK_IMPORTED_MODULE_11__["default"]
   },
   antd: {
-    addGroupAction: _AntDActionElement__WEBPACK_IMPORTED_MODULE_5__["default"],
-    addRuleAction: _AntDActionElement__WEBPACK_IMPORTED_MODULE_5__["default"],
-    combinatorSelector: _AntDValueSelector__WEBPACK_IMPORTED_MODULE_8__["default"],
-    fieldSelector: _AntDValueSelector__WEBPACK_IMPORTED_MODULE_8__["default"],
-    notToggle: _AntDNotToggle__WEBPACK_IMPORTED_MODULE_6__["default"],
-    operatorSelector: _AntDValueSelector__WEBPACK_IMPORTED_MODULE_8__["default"],
-    removeGroupAction: _AntDActionElement__WEBPACK_IMPORTED_MODULE_5__["default"],
-    removeRuleAction: _AntDActionElement__WEBPACK_IMPORTED_MODULE_5__["default"],
-    valueEditor: _AntDValueEditor__WEBPACK_IMPORTED_MODULE_7__["default"]
+    addGroupAction: _AntDActionElement__WEBPACK_IMPORTED_MODULE_6__["default"],
+    addRuleAction: _AntDActionElement__WEBPACK_IMPORTED_MODULE_6__["default"],
+    combinatorSelector: _AntDValueSelector__WEBPACK_IMPORTED_MODULE_9__["default"],
+    fieldSelector: _AntDValueSelector__WEBPACK_IMPORTED_MODULE_9__["default"],
+    notToggle: _AntDNotToggle__WEBPACK_IMPORTED_MODULE_7__["default"],
+    operatorSelector: _AntDValueSelector__WEBPACK_IMPORTED_MODULE_9__["default"],
+    removeGroupAction: _AntDActionElement__WEBPACK_IMPORTED_MODULE_6__["default"],
+    removeRuleAction: _AntDActionElement__WEBPACK_IMPORTED_MODULE_6__["default"],
+    valueEditor: _AntDValueEditor__WEBPACK_IMPORTED_MODULE_8__["default"]
   }
 };
 var preparedFields = {
@@ -581,14 +604,14 @@ var preparedFields = {
 };
 var preparedQueries = {
   primary: {
-    id: "g-".concat(Object(nanoid__WEBPACK_IMPORTED_MODULE_0__["nanoid"])()),
+    id: "g-".concat(Object(nanoid__WEBPACK_IMPORTED_MODULE_1__["nanoid"])()),
     rules: [{
-      id: "r-".concat(Object(nanoid__WEBPACK_IMPORTED_MODULE_0__["nanoid"])()),
+      id: "r-".concat(Object(nanoid__WEBPACK_IMPORTED_MODULE_1__["nanoid"])()),
       field: 'firstName',
       value: 'Steve',
       operator: '='
     }, {
-      id: "r-".concat(Object(nanoid__WEBPACK_IMPORTED_MODULE_0__["nanoid"])()),
+      id: "r-".concat(Object(nanoid__WEBPACK_IMPORTED_MODULE_1__["nanoid"])()),
       field: 'lastName',
       value: 'Vai',
       operator: '='
@@ -597,20 +620,20 @@ var preparedQueries = {
     not: false
   },
   secondary: {
-    id: "g-".concat(Object(nanoid__WEBPACK_IMPORTED_MODULE_0__["nanoid"])()),
+    id: "g-".concat(Object(nanoid__WEBPACK_IMPORTED_MODULE_1__["nanoid"])()),
     rules: [{
       field: 'age',
-      id: "r-".concat(Object(nanoid__WEBPACK_IMPORTED_MODULE_0__["nanoid"])()),
+      id: "r-".concat(Object(nanoid__WEBPACK_IMPORTED_MODULE_1__["nanoid"])()),
       operator: '>',
       value: '28'
     }, {
       field: 'isMusician',
-      id: "r-".concat(Object(nanoid__WEBPACK_IMPORTED_MODULE_0__["nanoid"])()),
+      id: "r-".concat(Object(nanoid__WEBPACK_IMPORTED_MODULE_1__["nanoid"])()),
       operator: '=',
       value: true
     }, {
       field: 'instrument',
-      id: "r-".concat(Object(nanoid__WEBPACK_IMPORTED_MODULE_0__["nanoid"])()),
+      id: "r-".concat(Object(nanoid__WEBPACK_IMPORTED_MODULE_1__["nanoid"])()),
       operator: '=',
       value: 'Guitar'
     }],
@@ -618,7 +641,7 @@ var preparedQueries = {
     not: false
   },
   generic: {
-    id: "g-".concat(Object(nanoid__WEBPACK_IMPORTED_MODULE_0__["nanoid"])()),
+    id: "g-".concat(Object(nanoid__WEBPACK_IMPORTED_MODULE_1__["nanoid"])()),
     combinator: 'and',
     not: false,
     rules: []
@@ -626,42 +649,42 @@ var preparedQueries = {
 };
 
 var RootView = function RootView() {
-  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_1__["useState"])(preparedQueries.primary),
+  var _useState = Object(react__WEBPACK_IMPORTED_MODULE_2__["useState"])(preparedQueries.primary),
       _useState2 = _slicedToArray(_useState, 2),
       query = _useState2[0],
       setQuery = _useState2[1];
 
-  var _useState3 = Object(react__WEBPACK_IMPORTED_MODULE_1__["useState"])(preparedFields.primary),
+  var _useState3 = Object(react__WEBPACK_IMPORTED_MODULE_2__["useState"])(preparedFields.primary),
       _useState4 = _slicedToArray(_useState3, 2),
       fields = _useState4[0],
       setFields = _useState4[1];
 
-  var _useState5 = Object(react__WEBPACK_IMPORTED_MODULE_1__["useState"])('json'),
+  var _useState5 = Object(react__WEBPACK_IMPORTED_MODULE_2__["useState"])('json'),
       _useState6 = _slicedToArray(_useState5, 2),
       format = _useState6[0],
       setFormat = _useState6[1];
 
-  var _useState7 = Object(react__WEBPACK_IMPORTED_MODULE_1__["useState"])(false),
+  var _useState7 = Object(react__WEBPACK_IMPORTED_MODULE_2__["useState"])(false),
       _useState8 = _slicedToArray(_useState7, 2),
       showCombinatorsBetweenRules = _useState8[0],
       setShowCombinatorsBetweenRules = _useState8[1];
 
-  var _useState9 = Object(react__WEBPACK_IMPORTED_MODULE_1__["useState"])(false),
+  var _useState9 = Object(react__WEBPACK_IMPORTED_MODULE_2__["useState"])(false),
       _useState10 = _slicedToArray(_useState9, 2),
       showNotToggle = _useState10[0],
       setShowNotToggle = _useState10[1];
 
-  var _useState11 = Object(react__WEBPACK_IMPORTED_MODULE_1__["useState"])(true),
+  var _useState11 = Object(react__WEBPACK_IMPORTED_MODULE_2__["useState"])(true),
       _useState12 = _slicedToArray(_useState11, 2),
       resetOnFieldChange = _useState12[0],
       setResetOnFieldChange = _useState12[1];
 
-  var _useState13 = Object(react__WEBPACK_IMPORTED_MODULE_1__["useState"])(false),
+  var _useState13 = Object(react__WEBPACK_IMPORTED_MODULE_2__["useState"])(false),
       _useState14 = _slicedToArray(_useState13, 2),
       resetOnOperatorChange = _useState14[0],
       setResetOnOperatorChange = _useState14[1];
 
-  var _useState15 = Object(react__WEBPACK_IMPORTED_MODULE_1__["useState"])('default'),
+  var _useState15 = Object(react__WEBPACK_IMPORTED_MODULE_2__["useState"])('default'),
       _useState16 = _slicedToArray(_useState15, 2),
       style = _useState16[0],
       setStyle = _useState16[1];
@@ -685,37 +708,120 @@ var RootView = function RootView() {
     setQuery(query);
   };
 
-  var formatString = format === 'json_without_ids' ? JSON.stringify(JSON.parse(Object(_src__WEBPACK_IMPORTED_MODULE_3__["formatQuery"])(query, {
+  var formatString = format === 'json_without_ids' ? JSON.stringify(JSON.parse(Object(_src__WEBPACK_IMPORTED_MODULE_4__["formatQuery"])(query, {
     format: format
-  })), null, 2) : format === 'parameterized' ? JSON.stringify(Object(_src__WEBPACK_IMPORTED_MODULE_3__["formatQuery"])(query, {
+  })), null, 2) : format === 'parameterized' ? JSON.stringify(Object(_src__WEBPACK_IMPORTED_MODULE_4__["formatQuery"])(query, {
     format: format
-  }), null, 2) : Object(_src__WEBPACK_IMPORTED_MODULE_3__["formatQuery"])(query, {
+  }), null, 2) : Object(_src__WEBPACK_IMPORTED_MODULE_4__["formatQuery"])(query, {
     format: format
   });
-  var qbWrapperClassName = "scroll ".concat(style === 'bootstrap' ? 'with-bootstrap' : style === 'antd' ? 'with-antd' : '');
-  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-    className: "flex-box-outer"
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-    className: "control-panel"
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("button", {
+  var qbWrapperClassName = "with-".concat(style);
+  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(antd__WEBPACK_IMPORTED_MODULE_0__["Layout"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(Header, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(Title, {
+    level: 3,
+    style: {
+      display: 'inline-block'
+    }
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("a", {
+    href: "https://github.com/sapientglobalmarkets/react-querybuilder"
+  }, "React Query Builder"))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(antd__WEBPACK_IMPORTED_MODULE_0__["Layout"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(Sider, {
+    theme: "light",
+    width: 260,
+    style: {
+      padding: '1rem'
+    }
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(Title, {
+    level: 4
+  }, "Style"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(antd__WEBPACK_IMPORTED_MODULE_0__["Select"], {
+    value: style,
+    onChange: function onChange(v) {
+      return setStyle(v);
+    }
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(Option, {
+    value: "default"
+  }, "Default"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(Option, {
+    value: "bootstrap"
+  }, "Bootstrap"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(Option, {
+    value: "antd"
+  }, "Ant Design")), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(antd__WEBPACK_IMPORTED_MODULE_0__["Divider"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(Title, {
+    level: 4
+  }, "Options"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("div", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("div", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(antd__WEBPACK_IMPORTED_MODULE_0__["Checkbox"], {
+    checked: showCombinatorsBetweenRules,
+    onChange: function onChange(e) {
+      return setShowCombinatorsBetweenRules(e.target.checked);
+    }
+  }, "Show combinators between rules")), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("div", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(antd__WEBPACK_IMPORTED_MODULE_0__["Checkbox"], {
+    checked: showNotToggle,
+    onChange: function onChange(e) {
+      return setShowNotToggle(e.target.checked);
+    }
+  }, "Show \"not\" toggle")), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("div", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(antd__WEBPACK_IMPORTED_MODULE_0__["Checkbox"], {
+    checked: resetOnFieldChange,
+    onChange: function onChange(e) {
+      return setResetOnFieldChange(e.target.checked);
+    }
+  }, "Reset rule on field change")), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("div", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(antd__WEBPACK_IMPORTED_MODULE_0__["Checkbox"], {
+    checked: resetOnOperatorChange,
+    onChange: function onChange(e) {
+      return setResetOnOperatorChange(e.target.checked);
+    }
+  }, "Reset rule on operator change"))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(antd__WEBPACK_IMPORTED_MODULE_0__["Divider"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(Title, {
+    level: 4
+  }, "Output"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("div", {
+    style: {
+      display: 'flex',
+      justifyContent: 'space-between',
+      flexDirection: 'column'
+    }
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(antd__WEBPACK_IMPORTED_MODULE_0__["Radio"], {
+    checked: format === 'json',
+    onChange: function onChange() {
+      return setFormat('json');
+    }
+  }, "JSON"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(antd__WEBPACK_IMPORTED_MODULE_0__["Radio"], {
+    checked: format === 'json_without_ids',
+    onChange: function onChange() {
+      return setFormat('json_without_ids');
+    }
+  }, "JSON Without IDs"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(antd__WEBPACK_IMPORTED_MODULE_0__["Radio"], {
+    checked: format === 'sql',
+    onChange: function onChange() {
+      return setFormat('sql');
+    }
+  }, "SQL"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(antd__WEBPACK_IMPORTED_MODULE_0__["Radio"], {
+    checked: format === 'parameterized',
+    onChange: function onChange() {
+      return setFormat('parameterized');
+    }
+  }, "Parameterized")), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(antd__WEBPACK_IMPORTED_MODULE_0__["Divider"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(Title, {
+    level: 4
+  }, "Installation"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("pre", null, "npm i react-querybuilder"), "OR", /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("pre", null, "yarn add react-querybuilder")), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(Content, {
+    style: {
+      backgroundColor: '#ffffff',
+      padding: '1rem 1rem 0 0'
+    }
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(antd__WEBPACK_IMPORTED_MODULE_0__["Space"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(antd__WEBPACK_IMPORTED_MODULE_0__["Button"], {
+    type: "default",
     onClick: function onClick() {
       return loadQuery('primary');
     }
-  }, "Load primary query"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("button", {
+  }, "Load query #1"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(antd__WEBPACK_IMPORTED_MODULE_0__["Button"], {
+    type: "default",
     onClick: function onClick() {
       return loadQuery('secondary');
     }
-  }, "Load secondary query"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("button", {
+  }, "Load query #2"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(antd__WEBPACK_IMPORTED_MODULE_0__["Button"], {
+    type: "default",
     onClick: function onClick() {
       return loadQuery();
     }
-  }, "Clear query")), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("hr", null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-    className: "flex-box"
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
+  }, "Load query #3")), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("div", {
     className: qbWrapperClassName
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("form", {
-    className: "form-inline"
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_src__WEBPACK_IMPORTED_MODULE_3__["default"], {
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("form", {
+    className: "form-inline",
+    style: {
+      marginTop: '1rem'
+    }
+  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(_src__WEBPACK_IMPORTED_MODULE_4__["default"], {
     query: query,
     fields: fields,
     controlClassnames: controlClassnames[style],
@@ -725,77 +831,10 @@ var RootView = function RootView() {
     showNotToggle: showNotToggle,
     resetOnFieldChange: resetOnFieldChange,
     resetOnOperatorChange: resetOnOperatorChange
-  }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-    className: "shrink query-log scroll"
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("h4", null, "Style"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("select", {
-    value: style,
-    onChange: function onChange(e) {
-      return setStyle(e.target.value);
-    }
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("option", {
-    value: "default"
-  }, "Default"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("option", {
-    value: "bootstrap"
-  }, "Bootstrap"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("option", {
-    value: "antd"
-  }, "Ant Design")), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("h4", null, "Options"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("label", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("input", {
-    type: "checkbox",
-    checked: showCombinatorsBetweenRules,
-    onChange: function onChange(e) {
-      return setShowCombinatorsBetweenRules(e.target.checked);
-    }
-  }), "Show combinators between rules")), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("label", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("input", {
-    type: "checkbox",
-    checked: showNotToggle,
-    onChange: function onChange(e) {
-      return setShowNotToggle(e.target.checked);
-    }
-  }), "Show \"not\" toggle")), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("label", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("input", {
-    type: "checkbox",
-    checked: resetOnFieldChange,
-    onChange: function onChange(e) {
-      return setResetOnFieldChange(e.target.checked);
-    }
-  }), "Reset rule on field change")), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("label", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("input", {
-    type: "checkbox",
-    checked: resetOnOperatorChange,
-    onChange: function onChange(e) {
-      return setResetOnOperatorChange(e.target.checked);
-    }
-  }), "Reset rule on operator change"))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("h4", null, "Query"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-    style: {
-      display: 'flex',
-      justifyContent: 'space-between',
-      flexDirection: 'column'
-    }
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("label", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("input", {
-    type: "radio",
-    checked: format === 'json',
-    onChange: function onChange() {
-      return setFormat('json');
-    }
-  }), "JSON"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("label", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("input", {
-    type: "radio",
-    checked: format === 'json_without_ids',
-    onChange: function onChange() {
-      return setFormat('json_without_ids');
-    }
-  }), "JSON Without IDs"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("label", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("input", {
-    type: "radio",
-    checked: format === 'sql',
-    onChange: function onChange() {
-      return setFormat('sql');
-    }
-  }), "SQL"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("label", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("input", {
-    type: "radio",
-    checked: format === 'parameterized',
-    onChange: function onChange() {
-      return setFormat('parameterized');
-    }
-  }), "Parameterized")), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("pre", null, formatString))));
+  }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(antd__WEBPACK_IMPORTED_MODULE_0__["Divider"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("pre", null, formatString))));
 };
 
-react_dom__WEBPACK_IMPORTED_MODULE_2___default.a.render( /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(RootView, null), document.querySelector('.container'));
+react_dom__WEBPACK_IMPORTED_MODULE_3___default.a.render( /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(RootView, null), document.querySelector('.container'));
 
 /***/ }),
 
@@ -814,6 +853,17 @@ react_dom__WEBPACK_IMPORTED_MODULE_2___default.a.render( /*#__PURE__*/react__WEB
 /*!**********************************!*\
   !*** ./demo/with-bootstrap.scss ***!
   \**********************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+// extracted by mini-css-extract-plugin
+
+/***/ }),
+
+/***/ "./demo/with-default.scss":
+/*!********************************!*\
+  !*** ./demo/with-default.scss ***!
+  \********************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
