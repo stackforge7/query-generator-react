@@ -86,10 +86,10 @@
 /************************************************************************/
 /******/ ({
 
-/***/ "./demo/AntDActionElement.tsx":
-/*!************************************!*\
-  !*** ./demo/AntDActionElement.tsx ***!
-  \************************************/
+/***/ "./demo/components/AntDActionElement.tsx":
+/*!***********************************************!*\
+  !*** ./demo/components/AntDActionElement.tsx ***!
+  \***********************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -121,10 +121,10 @@ AntDActionElement.displayName = 'AntDActionElement';
 
 /***/ }),
 
-/***/ "./demo/AntDNotToggle.tsx":
-/*!********************************!*\
-  !*** ./demo/AntDNotToggle.tsx ***!
-  \********************************/
+/***/ "./demo/components/AntDNotToggle.tsx":
+/*!*******************************************!*\
+  !*** ./demo/components/AntDNotToggle.tsx ***!
+  \*******************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -154,10 +154,10 @@ AntDNotToggle.displayName = 'AntDNotToggle';
 
 /***/ }),
 
-/***/ "./demo/AntDValueEditor.tsx":
-/*!**********************************!*\
-  !*** ./demo/AntDValueEditor.tsx ***!
-  \**********************************/
+/***/ "./demo/components/AntDValueEditor.tsx":
+/*!*********************************************!*\
+  !*** ./demo/components/AntDValueEditor.tsx ***!
+  \*********************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -242,10 +242,10 @@ AntDValueEditor.displayName = 'AntDValueEditor';
 
 /***/ }),
 
-/***/ "./demo/AntDValueSelector.tsx":
-/*!************************************!*\
-  !*** ./demo/AntDValueSelector.tsx ***!
-  \************************************/
+/***/ "./demo/components/AntDValueSelector.tsx":
+/*!***********************************************!*\
+  !*** ./demo/components/AntDValueSelector.tsx ***!
+  \***********************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -283,10 +283,10 @@ AntDValueSelector.displayName = 'AntDValueSelector';
 
 /***/ }),
 
-/***/ "./demo/BootstrapNotToggle.tsx":
-/*!*************************************!*\
-  !*** ./demo/BootstrapNotToggle.tsx ***!
-  \*************************************/
+/***/ "./demo/components/BootstrapNotToggle.tsx":
+/*!************************************************!*\
+  !*** ./demo/components/BootstrapNotToggle.tsx ***!
+  \************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -322,10 +322,10 @@ BootstrapNotToggle.displayName = 'BootstrapNotToggle';
 
 /***/ }),
 
-/***/ "./demo/BootstrapValueEditor.tsx":
-/*!***************************************!*\
-  !*** ./demo/BootstrapValueEditor.tsx ***!
-  \***************************************/
+/***/ "./demo/components/BootstrapValueEditor.tsx":
+/*!**************************************************!*\
+  !*** ./demo/components/BootstrapValueEditor.tsx ***!
+  \**************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -416,10 +416,10 @@ BootstrapValueEditor.displayName = 'ValueEditor';
 
 /***/ }),
 
-/***/ "./demo/MaterialActionElement.tsx":
-/*!****************************************!*\
-  !*** ./demo/MaterialActionElement.tsx ***!
-  \****************************************/
+/***/ "./demo/components/MaterialActionElement.tsx":
+/*!***************************************************!*\
+  !*** ./demo/components/MaterialActionElement.tsx ***!
+  \***************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -453,10 +453,10 @@ MaterialActionElement.displayName = 'MaterialActionElement';
 
 /***/ }),
 
-/***/ "./demo/MaterialNotToggle.tsx":
-/*!************************************!*\
-  !*** ./demo/MaterialNotToggle.tsx ***!
-  \************************************/
+/***/ "./demo/components/MaterialNotToggle.tsx":
+/*!***********************************************!*\
+  !*** ./demo/components/MaterialNotToggle.tsx ***!
+  \***********************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -491,10 +491,10 @@ MaterialNotToggle.displayName = 'MaterialNotToggle';
 
 /***/ }),
 
-/***/ "./demo/MaterialValueEditor.tsx":
-/*!**************************************!*\
-  !*** ./demo/MaterialValueEditor.tsx ***!
-  \**************************************/
+/***/ "./demo/components/MaterialValueEditor.tsx":
+/*!*************************************************!*\
+  !*** ./demo/components/MaterialValueEditor.tsx ***!
+  \*************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -596,10 +596,10 @@ MaterialValueEditor.displayName = 'MaterialValueEditor';
 
 /***/ }),
 
-/***/ "./demo/MaterialValueSelector.tsx":
-/*!****************************************!*\
-  !*** ./demo/MaterialValueSelector.tsx ***!
-  \****************************************/
+/***/ "./demo/components/MaterialValueSelector.tsx":
+/*!***************************************************!*\
+  !*** ./demo/components/MaterialValueSelector.tsx ***!
+  \***************************************************/
 /*! exports provided: default */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -643,17 +643,6 @@ MaterialValueSelector.displayName = 'MaterialValueSelector';
 
 /***/ }),
 
-/***/ "./demo/github-fork-ribbon.scss":
-/*!**************************************!*\
-  !*** ./demo/github-fork-ribbon.scss ***!
-  \**************************************/
-/*! no static exports found */
-/***/ (function(module, exports, __webpack_require__) {
-
-// extracted by mini-css-extract-plugin
-
-/***/ }),
-
 /***/ "./demo/main.tsx":
 /*!***********************!*\
   !*** ./demo/main.tsx ***!
@@ -672,26 +661,26 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _src__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../src */ "./src/index.ts");
 /* harmony import */ var _src_query_builder_scss__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../src/query-builder.scss */ "./src/query-builder.scss");
 /* harmony import */ var _src_query_builder_scss__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(_src_query_builder_scss__WEBPACK_IMPORTED_MODULE_5__);
-/* harmony import */ var _AntDActionElement__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./AntDActionElement */ "./demo/AntDActionElement.tsx");
-/* harmony import */ var _AntDNotToggle__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./AntDNotToggle */ "./demo/AntDNotToggle.tsx");
-/* harmony import */ var _AntDValueEditor__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ./AntDValueEditor */ "./demo/AntDValueEditor.tsx");
-/* harmony import */ var _AntDValueSelector__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ./AntDValueSelector */ "./demo/AntDValueSelector.tsx");
-/* harmony import */ var _BootstrapNotToggle__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ./BootstrapNotToggle */ "./demo/BootstrapNotToggle.tsx");
-/* harmony import */ var _BootstrapValueEditor__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ./BootstrapValueEditor */ "./demo/BootstrapValueEditor.tsx");
-/* harmony import */ var _github_fork_ribbon_scss__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ./github-fork-ribbon.scss */ "./demo/github-fork-ribbon.scss");
-/* harmony import */ var _github_fork_ribbon_scss__WEBPACK_IMPORTED_MODULE_12___default = /*#__PURE__*/__webpack_require__.n(_github_fork_ribbon_scss__WEBPACK_IMPORTED_MODULE_12__);
-/* harmony import */ var _MaterialActionElement__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! ./MaterialActionElement */ "./demo/MaterialActionElement.tsx");
-/* harmony import */ var _MaterialNotToggle__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! ./MaterialNotToggle */ "./demo/MaterialNotToggle.tsx");
-/* harmony import */ var _MaterialValueEditor__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! ./MaterialValueEditor */ "./demo/MaterialValueEditor.tsx");
-/* harmony import */ var _MaterialValueSelector__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! ./MaterialValueSelector */ "./demo/MaterialValueSelector.tsx");
-/* harmony import */ var _with_antd_less__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! ./with-antd.less */ "./demo/with-antd.less");
-/* harmony import */ var _with_antd_less__WEBPACK_IMPORTED_MODULE_17___default = /*#__PURE__*/__webpack_require__.n(_with_antd_less__WEBPACK_IMPORTED_MODULE_17__);
-/* harmony import */ var _with_bootstrap_scss__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(/*! ./with-bootstrap.scss */ "./demo/with-bootstrap.scss");
-/* harmony import */ var _with_bootstrap_scss__WEBPACK_IMPORTED_MODULE_18___default = /*#__PURE__*/__webpack_require__.n(_with_bootstrap_scss__WEBPACK_IMPORTED_MODULE_18__);
-/* harmony import */ var _with_default_scss__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! ./with-default.scss */ "./demo/with-default.scss");
-/* harmony import */ var _with_default_scss__WEBPACK_IMPORTED_MODULE_19___default = /*#__PURE__*/__webpack_require__.n(_with_default_scss__WEBPACK_IMPORTED_MODULE_19__);
-/* harmony import */ var _with_material_scss__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(/*! ./with-material.scss */ "./demo/with-material.scss");
-/* harmony import */ var _with_material_scss__WEBPACK_IMPORTED_MODULE_20___default = /*#__PURE__*/__webpack_require__.n(_with_material_scss__WEBPACK_IMPORTED_MODULE_20__);
+/* harmony import */ var _components_AntDActionElement__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./components/AntDActionElement */ "./demo/components/AntDActionElement.tsx");
+/* harmony import */ var _components_AntDNotToggle__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./components/AntDNotToggle */ "./demo/components/AntDNotToggle.tsx");
+/* harmony import */ var _components_AntDValueEditor__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ./components/AntDValueEditor */ "./demo/components/AntDValueEditor.tsx");
+/* harmony import */ var _components_AntDValueSelector__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ./components/AntDValueSelector */ "./demo/components/AntDValueSelector.tsx");
+/* harmony import */ var _components_BootstrapNotToggle__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ./components/BootstrapNotToggle */ "./demo/components/BootstrapNotToggle.tsx");
+/* harmony import */ var _components_BootstrapValueEditor__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ./components/BootstrapValueEditor */ "./demo/components/BootstrapValueEditor.tsx");
+/* harmony import */ var _components_MaterialActionElement__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ./components/MaterialActionElement */ "./demo/components/MaterialActionElement.tsx");
+/* harmony import */ var _components_MaterialNotToggle__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! ./components/MaterialNotToggle */ "./demo/components/MaterialNotToggle.tsx");
+/* harmony import */ var _components_MaterialValueEditor__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! ./components/MaterialValueEditor */ "./demo/components/MaterialValueEditor.tsx");
+/* harmony import */ var _components_MaterialValueSelector__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! ./components/MaterialValueSelector */ "./demo/components/MaterialValueSelector.tsx");
+/* harmony import */ var _styles_github_fork_ribbon_scss__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! ./styles/github-fork-ribbon.scss */ "./demo/styles/github-fork-ribbon.scss");
+/* harmony import */ var _styles_github_fork_ribbon_scss__WEBPACK_IMPORTED_MODULE_16___default = /*#__PURE__*/__webpack_require__.n(_styles_github_fork_ribbon_scss__WEBPACK_IMPORTED_MODULE_16__);
+/* harmony import */ var _styles_with_antd_less__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! ./styles/with-antd.less */ "./demo/styles/with-antd.less");
+/* harmony import */ var _styles_with_antd_less__WEBPACK_IMPORTED_MODULE_17___default = /*#__PURE__*/__webpack_require__.n(_styles_with_antd_less__WEBPACK_IMPORTED_MODULE_17__);
+/* harmony import */ var _styles_with_bootstrap_scss__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(/*! ./styles/with-bootstrap.scss */ "./demo/styles/with-bootstrap.scss");
+/* harmony import */ var _styles_with_bootstrap_scss__WEBPACK_IMPORTED_MODULE_18___default = /*#__PURE__*/__webpack_require__.n(_styles_with_bootstrap_scss__WEBPACK_IMPORTED_MODULE_18__);
+/* harmony import */ var _styles_with_default_scss__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! ./styles/with-default.scss */ "./demo/styles/with-default.scss");
+/* harmony import */ var _styles_with_default_scss__WEBPACK_IMPORTED_MODULE_19___default = /*#__PURE__*/__webpack_require__.n(_styles_with_default_scss__WEBPACK_IMPORTED_MODULE_19__);
+/* harmony import */ var _styles_with_material_scss__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(/*! ./styles/with-material.scss */ "./demo/styles/with-material.scss");
+/* harmony import */ var _styles_with_material_scss__WEBPACK_IMPORTED_MODULE_20___default = /*#__PURE__*/__webpack_require__.n(_styles_with_material_scss__WEBPACK_IMPORTED_MODULE_20__);
 function _slicedToArray(arr, i) { return _arrayWithHoles(arr) || _iterableToArrayLimit(arr, i) || _unsupportedIterableToArray(arr, i) || _nonIterableRest(); }
 
 function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
@@ -748,30 +737,30 @@ var controlClassnames = {
 var controlElements = {
   default: {},
   bootstrap: {
-    notToggle: _BootstrapNotToggle__WEBPACK_IMPORTED_MODULE_10__["default"],
-    valueEditor: _BootstrapValueEditor__WEBPACK_IMPORTED_MODULE_11__["default"]
+    notToggle: _components_BootstrapNotToggle__WEBPACK_IMPORTED_MODULE_10__["default"],
+    valueEditor: _components_BootstrapValueEditor__WEBPACK_IMPORTED_MODULE_11__["default"]
   },
   antd: {
-    addGroupAction: _AntDActionElement__WEBPACK_IMPORTED_MODULE_6__["default"],
-    addRuleAction: _AntDActionElement__WEBPACK_IMPORTED_MODULE_6__["default"],
-    combinatorSelector: _AntDValueSelector__WEBPACK_IMPORTED_MODULE_9__["default"],
-    fieldSelector: _AntDValueSelector__WEBPACK_IMPORTED_MODULE_9__["default"],
-    notToggle: _AntDNotToggle__WEBPACK_IMPORTED_MODULE_7__["default"],
-    operatorSelector: _AntDValueSelector__WEBPACK_IMPORTED_MODULE_9__["default"],
-    removeGroupAction: _AntDActionElement__WEBPACK_IMPORTED_MODULE_6__["default"],
-    removeRuleAction: _AntDActionElement__WEBPACK_IMPORTED_MODULE_6__["default"],
-    valueEditor: _AntDValueEditor__WEBPACK_IMPORTED_MODULE_8__["default"]
+    addGroupAction: _components_AntDActionElement__WEBPACK_IMPORTED_MODULE_6__["default"],
+    addRuleAction: _components_AntDActionElement__WEBPACK_IMPORTED_MODULE_6__["default"],
+    combinatorSelector: _components_AntDValueSelector__WEBPACK_IMPORTED_MODULE_9__["default"],
+    fieldSelector: _components_AntDValueSelector__WEBPACK_IMPORTED_MODULE_9__["default"],
+    notToggle: _components_AntDNotToggle__WEBPACK_IMPORTED_MODULE_7__["default"],
+    operatorSelector: _components_AntDValueSelector__WEBPACK_IMPORTED_MODULE_9__["default"],
+    removeGroupAction: _components_AntDActionElement__WEBPACK_IMPORTED_MODULE_6__["default"],
+    removeRuleAction: _components_AntDActionElement__WEBPACK_IMPORTED_MODULE_6__["default"],
+    valueEditor: _components_AntDValueEditor__WEBPACK_IMPORTED_MODULE_8__["default"]
   },
   material: {
-    addGroupAction: _MaterialActionElement__WEBPACK_IMPORTED_MODULE_13__["default"],
-    addRuleAction: _MaterialActionElement__WEBPACK_IMPORTED_MODULE_13__["default"],
-    combinatorSelector: _MaterialValueSelector__WEBPACK_IMPORTED_MODULE_16__["default"],
-    fieldSelector: _MaterialValueSelector__WEBPACK_IMPORTED_MODULE_16__["default"],
-    notToggle: _MaterialNotToggle__WEBPACK_IMPORTED_MODULE_14__["default"],
-    operatorSelector: _MaterialValueSelector__WEBPACK_IMPORTED_MODULE_16__["default"],
-    removeGroupAction: _MaterialActionElement__WEBPACK_IMPORTED_MODULE_13__["default"],
-    removeRuleAction: _MaterialActionElement__WEBPACK_IMPORTED_MODULE_13__["default"],
-    valueEditor: _MaterialValueEditor__WEBPACK_IMPORTED_MODULE_15__["default"]
+    addGroupAction: _components_MaterialActionElement__WEBPACK_IMPORTED_MODULE_12__["default"],
+    addRuleAction: _components_MaterialActionElement__WEBPACK_IMPORTED_MODULE_12__["default"],
+    combinatorSelector: _components_MaterialValueSelector__WEBPACK_IMPORTED_MODULE_15__["default"],
+    fieldSelector: _components_MaterialValueSelector__WEBPACK_IMPORTED_MODULE_15__["default"],
+    notToggle: _components_MaterialNotToggle__WEBPACK_IMPORTED_MODULE_13__["default"],
+    operatorSelector: _components_MaterialValueSelector__WEBPACK_IMPORTED_MODULE_15__["default"],
+    removeGroupAction: _components_MaterialActionElement__WEBPACK_IMPORTED_MODULE_12__["default"],
+    removeRuleAction: _components_MaterialActionElement__WEBPACK_IMPORTED_MODULE_12__["default"],
+    valueEditor: _components_MaterialValueEditor__WEBPACK_IMPORTED_MODULE_14__["default"]
   }
 };
 var preparedFields = {
@@ -1090,10 +1079,10 @@ react_dom__WEBPACK_IMPORTED_MODULE_3___default.a.render( /*#__PURE__*/react__WEB
 
 /***/ }),
 
-/***/ "./demo/with-antd.less":
-/*!*****************************!*\
-  !*** ./demo/with-antd.less ***!
-  \*****************************/
+/***/ "./demo/styles/github-fork-ribbon.scss":
+/*!*********************************************!*\
+  !*** ./demo/styles/github-fork-ribbon.scss ***!
+  \*********************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1101,10 +1090,10 @@ react_dom__WEBPACK_IMPORTED_MODULE_3___default.a.render( /*#__PURE__*/react__WEB
 
 /***/ }),
 
-/***/ "./demo/with-bootstrap.scss":
-/*!**********************************!*\
-  !*** ./demo/with-bootstrap.scss ***!
-  \**********************************/
+/***/ "./demo/styles/with-antd.less":
+/*!************************************!*\
+  !*** ./demo/styles/with-antd.less ***!
+  \************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1112,10 +1101,10 @@ react_dom__WEBPACK_IMPORTED_MODULE_3___default.a.render( /*#__PURE__*/react__WEB
 
 /***/ }),
 
-/***/ "./demo/with-default.scss":
-/*!********************************!*\
-  !*** ./demo/with-default.scss ***!
-  \********************************/
+/***/ "./demo/styles/with-bootstrap.scss":
+/*!*****************************************!*\
+  !*** ./demo/styles/with-bootstrap.scss ***!
+  \*****************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -1123,10 +1112,21 @@ react_dom__WEBPACK_IMPORTED_MODULE_3___default.a.render( /*#__PURE__*/react__WEB
 
 /***/ }),
 
-/***/ "./demo/with-material.scss":
-/*!*********************************!*\
-  !*** ./demo/with-material.scss ***!
-  \*********************************/
+/***/ "./demo/styles/with-default.scss":
+/*!***************************************!*\
+  !*** ./demo/styles/with-default.scss ***!
+  \***************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+// extracted by mini-css-extract-plugin
+
+/***/ }),
+
+/***/ "./demo/styles/with-material.scss":
+/*!****************************************!*\
+  !*** ./demo/styles/with-material.scss ***!
+  \****************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
