@@ -61,7 +61,7 @@ const testMaterialSelect = (
   Component: React.ComponentType<ValueEditorProps> | React.ComponentType<ValueSelectorProps>,
   props: any
 ) => {
-  const testValues = props.values ?? props.options;
+  const testValues: NameLabelPair[] = props.values ?? props.options;
   const testVal = testValues[1];
 
   it('should render the correct number of options', () => {
