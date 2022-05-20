@@ -1,6 +1,6 @@
 {
-  "name": "react-querybuilder-basic-example",
-  "description": "React Query Builder Basic Example",
+  "name": "react-querybuilder-basic-ts-example",
+  "description": "React Query Builder Basic Example (TypeScript)",
   "private": true,
   "dependencies": {
     "react": "^18.1.0",
