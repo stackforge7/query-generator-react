@@ -1,49 +1,45 @@
 import type { ValueProcessorInternal } from '../../types';
 import { shouldRenderAsNumber, toArray, trimIfString } from './utils';
 
+const shouldNegate = (op: string) => /^(does)?not/i.test(op);
+
 export const internalValueProcessorCEL: ValueProcessorInternal = (
   { field, operator, value, valueSource },
   { parseNumbers }
 ) => {
   const valueIsField = valueSource === 'field';
-  const operatorLowerCase = operator.toLowerCase().replace(/^=$/, '==');
+  const operatorTL = operator.replace(/^=$/, '==');
   const useBareValue =
     typeof value === 'number' ||
     typeof value === 'boolean' ||
     typeof value === 'bigint' ||
     shouldRenderAsNumber(value, parseNumbers);
   if (
-    operatorLowerCase === '<' ||
-    operatorLowerCase === '<=' ||
-    operatorLowerCase === '==' ||
-    operatorLowerCase === '!=' ||
-    operatorLowerCase === '>' ||
-    operatorLowerCase === '>='
+    operatorTL === '<' ||
+    operatorTL === '<=' ||
+    operatorTL === '==' ||
+    operatorTL === '!=' ||
+    operatorTL === '>' ||
+    operatorTL === '>='
   ) {
-    return `${field} ${operatorLowerCase} ${
+    return `${field} ${operatorTL} ${
       valueIsField || useBareValue ? trimIfString(value) : `"${value}"`
     }`;
-  } else if (operatorLowerCase === 'contains' || operatorLowerCase === 'doesnotcontain') {
-    const negate = operatorLowerCase === 'doesnotcontain' ? '!' : '';
-    return `${negate}${field}.contains(${
-      valueIsField || useBareValue ? trimIfString(value) : `"${value}"`
-    })`;
-  } else if (operatorLowerCase === 'beginswith' || operatorLowerCase === 'doesnotbeginwith') {
-    const negate = operatorLowerCase === 'doesnotbeginwith' ? '!' : '';
-    return `${negate}${field}.startsWith(${
-      valueIsField || useBareValue ? trimIfString(value) : `"${value}"`
-    })`;
-  } else if (operatorLowerCase === 'endswith' || operatorLowerCase === 'doesnotendwith') {
-    const negate = operatorLowerCase === 'doesnotendwith' ? '!' : '';
-    return `${negate}${field}.endsWith(${
-      valueIsField || useBareValue ? trimIfString(value) : `"${value}"`
-    })`;
-  } else if (operatorLowerCase === 'null') {
+  } else if (operatorTL === 'contains' || operatorTL === 'doesNotContain') {
+    const negate = shouldNegate(operatorTL) ? '!' : '';
+    return `${negate}${field}.contains(${valueIsField ? trimIfString(value) : `"${value}"`})`;
+  } else if (operatorTL === 'beginsWith' || operatorTL === 'doesNotBeginWith') {
+    const negate = shouldNegate(operatorTL) ? '!' : '';
+    return `${negate}${field}.startsWith(${valueIsField ? trimIfString(value) : `"${value}"`})`;
+  } else if (operatorTL === 'endsWith' || operatorTL === 'doesNotEndWith') {
+    const negate = shouldNegate(operatorTL) ? '!' : '';
+    return `${negate}${field}.endsWith(${valueIsField ? trimIfString(value) : `"${value}"`})`;
+  } else if (operatorTL === 'null') {
     return `${field} == null`;
-  } else if (operatorLowerCase === 'notnull') {
+  } else if (operatorTL === 'notNull') {
     return `${field} != null`;
-  } else if (operatorLowerCase === 'in' || operatorLowerCase === 'notin') {
-    const negate = operatorLowerCase === 'notin';
+  } else if (operatorTL === 'in' || operatorTL === 'notIn') {
+    const negate = shouldNegate(operatorTL);
     const valArray = toArray(value);
     if (valArray.length > 0) {
       return `${negate ? '!(' : ''}${field} in [${valArray
@@ -56,7 +52,7 @@ export const internalValueProcessorCEL: ValueProcessorInternal = (
     } else {
       return '';
     }
-  } else if (operatorLowerCase === 'between' || operatorLowerCase === 'notbetween') {
+  } else if (operatorTL === 'between' || operatorTL === 'notBetween') {
     const valArray = toArray(value);
     if (valArray.length >= 2 && !!valArray[0] && !!valArray[1]) {
       const [first, second] = valArray;
