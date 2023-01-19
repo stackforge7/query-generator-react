@@ -2,7 +2,7 @@ import { useMemo } from 'react';
 import type { KeyboardType } from 'react-native';
 import { StyleSheet, Switch, TextInput, View } from 'react-native';
 import { getFirstOption, parseNumber, useValueEditor } from 'react-querybuilder';
-import { defaultStyles } from '../styles';
+import { defaultNativeStyles } from '../styles';
 import type { ValueEditorNativeProps } from '../types';
 import { NativeValueSelector } from './NativeValueSelector';
 
@@ -26,12 +26,15 @@ export const NativeValueEditor = ({
 }: ValueEditorNativeProps) => {
   const styles = useMemo(
     () => ({
-      value: StyleSheet.flatten([defaultStyles.value, props.schema.styles?.value]),
+      value: StyleSheet.flatten([defaultNativeStyles.value, props.schema.styles?.value]),
       valueEditorSwitch: StyleSheet.flatten([
-        defaultStyles.valueEditorSwitch,
+        defaultNativeStyles.valueEditorSwitch,
         props.schema.styles?.valueEditorSwitch,
       ]),
-      valueList: StyleSheet.flatten([defaultStyles.valueList, props.schema.styles?.valueList]),
+      valueList: StyleSheet.flatten([
+        defaultNativeStyles.valueList,
+        props.schema.styles?.valueList,
+      ]),
     }),
     [
       props.schema.styles?.value,

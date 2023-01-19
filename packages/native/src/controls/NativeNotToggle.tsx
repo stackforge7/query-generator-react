@@ -1,6 +1,6 @@
 import { useMemo } from 'react';
 import { StyleSheet, Switch, Text, View } from 'react-native';
-import { defaultStyles } from '../styles';
+import { defaultNativeStyles } from '../styles';
 import type { NotToggleNativeProps } from '../types';
 
 export const NativeNotToggle = ({
@@ -12,13 +12,13 @@ export const NativeNotToggle = ({
 }: NotToggleNativeProps) => {
   const styles = useMemo(
     () => ({
-      notToggle: StyleSheet.flatten([defaultStyles.notToggle, schema.styles?.notToggle]),
+      notToggle: StyleSheet.flatten([defaultNativeStyles.notToggle, schema.styles?.notToggle]),
       notToggleLabel: StyleSheet.flatten([
-        defaultStyles.notToggleLabel,
+        defaultNativeStyles.notToggleLabel,
         schema.styles?.notToggleLabel,
       ]),
       notToggleSwitch: StyleSheet.flatten([
-        defaultStyles.notToggleSwitch,
+        defaultNativeStyles.notToggleSwitch,
         schema.styles?.notToggleSwitch,
       ]),
     }),
