@@ -1,31 +1,21 @@
-import { Picker } from '@react-native-picker/picker';
-import type { Option } from '@react-querybuilder/ts';
-import { useCallback, useMemo } from 'react';
-import { StyleSheet } from 'react-native';
-import { joinWith, splitBy, standardClassnames } from 'react-querybuilder';
+import { useMemo } from 'react';
+import { StyleSheet, TextInput } from 'react-native';
+import { joinWith, TestID, useValueSelector } from 'react-querybuilder';
 import { defaultNativeSelectStyles, defaultNativeStyles } from '../styles';
 import type { ValueSelectorNativeProps } from '../types';
 
-const regexpSC_combinators = RegExp(`\\b${standardClassnames.combinators}\\b`);
-const regexpSC_fields = RegExp(`\\b${standardClassnames.fields}\\b`);
-const regexpSC_operators = RegExp(`\\b${standardClassnames.operators}\\b`);
-const regexpSC_valueSource = RegExp(`\\b${standardClassnames.valueSource}\\b`);
-const regexpSC_value = RegExp(`\\b${standardClassnames.value}\\b`);
-
 export const NativeValueSelector = ({
   handleOnChange,
-  className = '',
-  options,
+  options: _options,
   value,
   disabled,
   multiple,
   listsAsArrays,
   schema,
   testID,
-  pickerComponent: PickerComponent = Picker,
 }: ValueSelectorNativeProps) => {
   const styles = useMemo(() => {
-    if (regexpSC_combinators.test(className)) {
+    if (testID === TestID.combinators) {
       return {
         selector: StyleSheet.flatten([
           defaultNativeStyles.combinatorSelector,
@@ -36,7 +26,7 @@ export const NativeValueSelector = ({
           schema.styles?.combinatorOption,
         ]),
       };
-    } else if (regexpSC_fields.test(className)) {
+    } else if (testID === TestID.fields) {
       return {
         selector: StyleSheet.flatten([
           defaultNativeStyles.fieldSelector,
@@ -44,7 +34,7 @@ export const NativeValueSelector = ({
         ]),
         option: StyleSheet.flatten([defaultNativeStyles.fieldOption, schema.styles?.fieldOption]),
       };
-    } else if (regexpSC_operators.test(className)) {
+    } else if (testID === TestID.operators) {
       return {
         selector: StyleSheet.flatten([
           defaultNativeStyles.operatorSelector,
@@ -55,7 +45,7 @@ export const NativeValueSelector = ({
           schema.styles?.operatorOption,
         ]),
       };
-    } else if (regexpSC_valueSource.test(className)) {
+    } else if (testID === TestID.valueSourceSelector) {
       return {
         selector: StyleSheet.flatten([
           defaultNativeStyles.valueSourceSelector,
@@ -66,7 +56,7 @@ export const NativeValueSelector = ({
           schema.styles?.valueSourceOption,
         ]),
       };
-    } else if (regexpSC_value.test(className)) {
+    } else if (testID === TestID.valueEditor) {
       return {
         selector: StyleSheet.flatten([
           defaultNativeStyles.valueEditorSelector,
@@ -80,7 +70,6 @@ export const NativeValueSelector = ({
     }
     return StyleSheet.create(defaultNativeSelectStyles);
   }, [
-    className,
     schema.styles?.combinatorOption,
     schema.styles?.combinatorSelector,
     schema.styles?.fieldOption,
@@ -91,36 +80,22 @@ export const NativeValueSelector = ({
     schema.styles?.valueEditorSelector,
     schema.styles?.valueSourceOption,
     schema.styles?.valueSourceSelector,
+    testID,
   ]);
 
-  const onChange = useCallback(
-    (v: string | string[]) => {
-      // istanbul ignore if
-      if (multiple) {
-        const valArray = Array.from(v);
-        handleOnChange(listsAsArrays ? valArray : joinWith(valArray, ','));
-      } else {
-        handleOnChange(v);
-      }
-    },
-    [handleOnChange, listsAsArrays, multiple]
-  );
+  const { onChange } = useValueSelector({ handleOnChange, listsAsArrays, multiple, value });
 
   // istanbul ignore next
-  const val = multiple ? (Array.isArray(value) ? value : splitBy(value, ',')) : value;
+  const val = multiple ? (Array.isArray(value) ? joinWith(value, ',') : value) : value;
 
   return (
-    <PickerComponent
+    <TextInput
       testID={testID}
       aria-disabled={disabled}
       style={styles.selector}
-      itemStyle={styles.option}
-      selectedValue={val}
-      onValueChange={onChange}>
-      {(options as Option[]).map(c => (
-        <PickerComponent.Item key={c.name} label={c.label} value={c.name} />
-      ))}
-    </PickerComponent>
+      value={val}
+      onChangeText={onChange}
+    />
   );
 };
 
