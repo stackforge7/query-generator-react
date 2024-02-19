@@ -357,9 +357,6 @@ Icon package: [`@mui/icons-material`](https://npmjs.com/package/@mui/icons-mater
 
 ## Migrating from older versions
 
-<!-- TODO: Use this commented line once v7 docs have been versioned -->
-<!-- -[Version 5 to version 6](/docs/6/migrate). -->
-
-- [Version 5 to version 6](/docs/migrate)
+- [Version 5 to version 6](/docs/6/migrate)
 - [Version 4 to version 5](/docs/5/migrate)
 - [Version 3 to version 4](/docs/4/migrate)

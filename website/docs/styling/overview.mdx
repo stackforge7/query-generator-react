@@ -8,7 +8,7 @@ import { QueryBuilderEmbed } from '@site/src/components/QueryBuilderEmbed';
 
 React Query Builder has a [flexible structure with specific classes assigned](./classnames) to each element in the component hierarchy, enabling a wide range of styling possibilities.
 
-The default stylesheet comes in CSS and SCSS flavors. Using SCSS allows you to override variables to tweak styles without having to replicate the entire rule set.
+The default stylesheet comes in CSS and SCSS flavors. Using SCSS allows you to override variables and tweak styles without having to replicate the entire rule set.
 
 ```ts
 import 'react-querybuilder/dist/query-builder.scss'; // recommended
@@ -16,7 +16,23 @@ import 'react-querybuilder/dist/query-builder.scss'; // recommended
 import 'react-querybuilder/dist/query-builder.css';
 ```
 
-The default SCSS variables include:
+## Layout only
+
+To load the default layout values only, without `background-color`, `border-style`, or other aesthetic styles, import `"react-querybuilder/dist/query-builder-layout.scss"` (or `css`) instead. This will define `flex-direction`, `gap`, alignment, etc.
+
+```ts
+import 'react-querybuilder/dist/query-builder-layout.scss'; // recommended
+// OR
+import 'react-querybuilder/dist/query-builder-layout.css';
+```
+
+## SCSS variables
+
+The default SCSS variables for layout include:
+
+%importcode /packages/react-querybuilder/src/query-builder-layout.scss#region=Basic
+
+And the variables for aesthetic styles are:
 
 %importcode /packages/react-querybuilder/src/query-builder.scss#region=Basic
 
@@ -59,11 +75,13 @@ export const fields = [
 
 The branch lines are colored <span style={{ color: 'red' }}>red</span> in the example above to stand out, but by default the branch lines use the same color, width, and style as the group borders. The following SCSS variables can be overridden to customize the branch lines.
 
+%importcode /packages/react-querybuilder/src/query-builder-layout.scss#region=Branches
+
 %importcode /packages/react-querybuilder/src/query-builder.scss#region=Branches
 
 ## Drag-and-drop
 
-When [drag-and-drop is enabled](../components/querybuilder#enabledraganddrop), the following variables control the hover styles.
+When [drag-and-drop is enabled](../components/querybuilder#enabledraganddrop), the following variables control styles for the dragged and hovered elements.
 
 %importcode /packages/react-querybuilder/src/query-builder.scss#region=Drag-and-drop
 
