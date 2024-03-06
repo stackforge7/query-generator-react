@@ -8,8 +8,8 @@ import Details from '@theme/Details';
 
 ## TL;DR
 
-- [Basic example (TypeScript)](https://codesandbox.io/s/github/react-querybuilder/react-querybuilder/tree/main/examples/basic-ts)
-- [Basic example (JavaScript)](https://codesandbox.io/s/github/react-querybuilder/react-querybuilder/tree/main/examples/basic)
+- [Basic example (TypeScript)](https://githubbox.com/react-querybuilder/react-querybuilder/tree/main/examples/basic-ts)
+- [Basic example (JavaScript)](https://githubbox.com/react-querybuilder/react-querybuilder/tree/main/examples/basic)
 - [More examples](https://github.com/react-querybuilder/react-querybuilder/tree/main/examples/)
 
 ## Installation
@@ -24,7 +24,7 @@ npm i react-querybuilder
 
 The simplest way to create a query builder is to render the `QueryBuilder` component with no props. (Be sure to import the official stylesheet, which is available in `.css` and `.scss` flavors.)
 
-<SandpackRQB rqbVersion={6} options={{ editorHeight: 160 }}>
+<SandpackRQB rqbVersion={7} options={{ editorHeight: 160 }}>
 
 ```tsx
 import { QueryBuilder } from 'react-querybuilder';
@@ -39,7 +39,7 @@ Functional, but not very useful. To really get value out of the query builder, w
 
 In the query builder below, click the "+ Rule" button and then the field selector to see the field choices.
 
-<SandpackRQB rqbVersion={6} options={{ editorHeight: 240 }}>
+<SandpackRQB rqbVersion={7} options={{ editorHeight: 240 }}>
 
 ```tsx
 import { QueryBuilder } from 'react-querybuilder';
@@ -59,7 +59,7 @@ Much more useful, but you probably want to monitor and control what users do wit
 
 The state variable `query` will be passed to the `query` prop, and the setter method `setQuery` will be used in the `onQueryChange` callback. Let's also seed the query object with a couple of rules, making sure that the `field` property of each rule matches the `name` property of one of our fields.
 
-<SandpackRQB rqbVersion={6} options={{ editorHeight: 480 }}>
+<SandpackRQB rqbVersion={7} options={{ editorHeight: 480 }}>
 
 ```tsx
 import { useState } from 'react';
@@ -117,7 +117,7 @@ export default () => {
 
 To convert a query object into other formats like [SQL](https://en.wikipedia.org/wiki/SQL), [MongoDB](https://www.mongodb.com/), and [CEL](https://github.com/google/cel-spec), you can use the `formatQuery` function ([full documentation](./utils/export)). The example below demonstrates the conversion of a query to its equivalent SQL form. Modify the query by manipulating the form elements and the SQL will update accordingly.
 
-<SandpackRQB rqbVersion={6} options={{ editorHeight: 480 }}>
+<SandpackRQB rqbVersion={7} options={{ editorHeight: 480 }}>
 
 ```tsx
 import { useState } from 'react';
