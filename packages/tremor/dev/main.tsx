@@ -3,7 +3,7 @@ import { createRoot } from 'react-dom/client';
 import { QueryBuilder } from 'react-querybuilder';
 import { DevLayout, useDevApp } from '@rqb-devapp';
 import { QueryBuilderTremor } from '../src';
-import './styles.scss';
+import './styles.css';
 
 const App = () => {
   const devApp = useDevApp();
