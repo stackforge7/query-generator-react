@@ -5,7 +5,7 @@ import type {
   RuleGroupType,
 } from '../../types/index.noReact';
 import { convertFromIC } from '../convertQuery';
-import { isRuleGroup, isRuleGroupType } from '../isRuleGroup';
+import { isRuleGroup } from '../isRuleGroup';
 import { isRuleOrGroupValid } from '../isRuleOrGroupValid';
 import { getOption } from '../optGroupUtils';
 
@@ -29,7 +29,7 @@ export const defaultRuleGroupProcessorJsonLogic: RuleGroupProcessor<RQBJsonLogic
     validationMap,
   } = options;
 
-  const query = isRuleGroupType(ruleGroup) ? ruleGroup : convertFromIC(ruleGroup);
+  const query = convertFromIC(ruleGroup);
 
   const processRuleGroup = (rg: RuleGroupType, _outermost?: boolean): RQBJsonLogic => {
     if (!isRuleOrGroupValid(rg, validationMap[rg.id ?? /* istanbul ignore next */ ''])) {
