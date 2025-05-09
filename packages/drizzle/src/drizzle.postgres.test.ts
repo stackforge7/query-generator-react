@@ -8,9 +8,6 @@ import type { TestSQLParams } from './drizzleTestUtils';
 import { dbSetup, dbTestsDrizzle, superUsers } from './drizzleTestUtils';
 import { generateDrizzleRuleGroupProcessor } from './generateDrizzleRuleGroupProcessor';
 
-const pglitePostgresDB = new PGlite();
-const drizzlePostgresDB = drizzle({ client: pglitePostgresDB });
-
 const columnsPostgres = {
   firstName: text().notNull(),
   lastName: text().notNull(),
@@ -21,7 +18,10 @@ const columnsPostgres = {
 };
 
 const tablePostgres = pgTable('superusers', columnsPostgres);
-const superUsersPostgres = superUsers('postgres');
+const superusers = superUsers('postgres');
+
+const pglitePostgresDB = new PGlite();
+const drizzlePostgresDB = drizzle({ client: pglitePostgresDB, schema: { superusers } });
 
 const testPostgres = ({ query, expectedResult, fqOptions }: TestSQLParams) => {
   test.each(['standard', 'independent combinators'])('%s', async testType => {
@@ -51,11 +51,11 @@ describe('Drizzle (PostgreSQL)', () => {
       { ruleGroupProcessor: generateDrizzleRuleGroupProcessor(tablePostgres) }
     );
     const result = await drizzlePostgresDB.select().from(tablePostgres).where(sql);
-    expect(result).toEqual(superUsersPostgres);
+    expect(result).toEqual(superusers);
   });
 
   // Common tests
-  for (const [name, t] of Object.entries(dbTestsDrizzle(superUsersPostgres))) {
+  for (const [name, t] of Object.entries(dbTestsDrizzle(superusers))) {
     describe(name, () => {
       testPostgres(t);
     });
