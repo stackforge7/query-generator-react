@@ -1,4 +1,4 @@
 module.exports = {
-  presets: ['@babel/env', ['@babel/react', { runtime: 'automatic' }], '@babel/typescript'],
+  presets: ['@babel/env', '@babel/typescript'],
   env: { development: { compact: true }, test: { compact: true } },
 };
